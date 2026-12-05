@@ -12,7 +12,7 @@ Rokkha Rx is a Bangla-first, offline-first counter assistant for Bangladesh's me
 > There is **no backend, database, API integration or AI/ML code** in this repository yet.
 
 ## Links
-- Live mockup: `<add Netlify link>`
+- Live mockup: https://rokkharx.netlify.app/
 - Pitch deck (PDF): `<add Google Drive link>`
 - Video pitch: `<add YouTube link>`
 - Repository: https://github.com/rifff-fin/App-Rokkha-Rx-aethermind-bracucc
