@@ -1,0 +1,9 @@
+# Only needed if you deploy on Netlify (Vercel: set Root Directory = web in the UI)
+[build]
+  base = "web"
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  # Vite 7 needs Node 20.19+ (or 22.12+)
+  NODE_VERSION = "22"

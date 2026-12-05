@@ -1,0 +1,12 @@
+[
+  { "id": 1, "brand": "Napa", "generic": "Paracetamol", "strength": "500 mg", "form": "Tablet", "company": "Beximco", "price": 1.2, "antibiotic": false, "otc": true, "aliases": ["napa", "নাপা", "paracetamol"] },
+  { "id": 2, "brand": "Napa Extra", "generic": "Paracetamol + Caffeine", "strength": "500/65 mg", "form": "Tablet", "company": "Beximco", "price": 2.5, "antibiotic": false, "otc": true, "aliases": ["napa extra", "নাপা এক্সট্রা"] },
+  { "id": 3, "brand": "Cef-3", "generic": "Cefixime", "strength": "200 mg", "form": "Capsule", "company": "Square", "price": 35, "antibiotic": true, "aware": "Watch", "course": { "perDay": 2, "days": 7 }, "aliases": ["cef 3", "cef3", "cef-3", "সেফ থ্রি", "সেফ৩", "cefixime"] },
+  { "id": 4, "brand": "Zimax", "generic": "Azithromycin", "strength": "500 mg", "form": "Tablet", "company": "Square", "price": 40, "antibiotic": true, "aware": "Watch", "course": { "perDay": 1, "days": 3 }, "aliases": ["zimax", "জিম্যাক্স", "azithro", "azithromycin"] },
+  { "id": 5, "brand": "Moxacil", "generic": "Amoxicillin", "strength": "500 mg", "form": "Capsule", "company": "Square", "price": 7, "antibiotic": true, "aware": "Access", "course": { "perDay": 3, "days": 5 }, "aliases": ["moxacil", "মক্সাসিল", "amoxicillin", "amoxi"] },
+  { "id": 6, "brand": "Seclo", "generic": "Omeprazole", "strength": "20 mg", "form": "Capsule", "company": "Square", "price": 6, "antibiotic": false, "otc": true, "aliases": ["seclo", "সেকলো", "omeprazole"] },
+  { "id": 7, "brand": "Fexo", "generic": "Fexofenadine", "strength": "120 mg", "form": "Tablet", "company": "Square", "price": 9, "antibiotic": false, "otc": true, "aliases": ["fexo", "ফেক্সো"] },
+  { "id": 8, "brand": "Orsaline-N", "generic": "Oral Rehydration Salt", "strength": "10.25 g", "form": "Sachet", "company": "SMC", "price": 6, "antibiotic": false, "otc": true, "aliases": ["orsaline", "স্যালাইন", "saline", "ors"] },
+  { "id": 9, "brand": "Ciprocin", "generic": "Ciprofloxacin", "strength": "500 mg", "form": "Tablet", "company": "Square", "price": 15, "antibiotic": true, "aware": "Watch", "course": { "perDay": 2, "days": 5 }, "aliases": ["ciprocin", "সিপ্রোসিন", "cipro", "ciprofloxacin"] },
+  { "id": 10, "brand": "Flagyl", "generic": "Metronidazole", "strength": "400 mg", "form": "Tablet", "company": "Sanofi", "price": 2.5, "antibiotic": true, "aware": "Access", "course": { "perDay": 3, "days": 5 }, "aliases": ["flagyl", "ফ্লাজিল", "metronidazole"] }
+]

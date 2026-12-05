@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-05",
+  "sales": 46,
+  "totals": { "cash": 8420, "bkash": 3150, "nagad": 1280, "baki": 960 },
+  "antibiotics": { "total": 9, "withRx": 3, "referred": 2, "fullCourse": 5 },
+  "baki": [
+    { "name": "করিম ভাই", "amount": 450, "since": "2026-11-28" },
+    { "name": "রহিমা আপা", "amount": 310, "since": "2026-12-01" },
+    { "name": "সোহেল", "amount": 200, "since": "2026-12-04" }
+  ]
+}

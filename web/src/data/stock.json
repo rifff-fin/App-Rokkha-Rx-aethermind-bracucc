@@ -1,0 +1,11 @@
+[
+  { "medicineId": 1, "batch": "NP2611", "expiry": "2027-08-31", "qty": 420, "reorderAt": 100 },
+  { "medicineId": 3, "batch": "CF2605", "expiry": "2027-01-04", "qty": 18, "reorderAt": 30 },
+  { "medicineId": 4, "batch": "ZX2603", "expiry": "2026-12-28", "qty": 22, "reorderAt": 20 },
+  { "medicineId": 5, "batch": "MX2608", "expiry": "2027-06-30", "qty": 150, "reorderAt": 60 },
+  { "medicineId": 6, "batch": "SC2610", "expiry": "2027-10-31", "qty": 260, "reorderAt": 80 },
+  { "medicineId": 7, "batch": "FX2602", "expiry": "2026-12-20", "qty": 35, "reorderAt": 20 },
+  { "medicineId": 8, "batch": "OR2609", "expiry": "2027-09-30", "qty": 12, "reorderAt": 40 },
+  { "medicineId": 9, "batch": "CP2607", "expiry": "2027-05-31", "qty": 60, "reorderAt": 30 },
+  { "medicineId": 10, "batch": "FG2601", "expiry": "2027-01-15", "qty": 90, "reorderAt": 50 }
+]

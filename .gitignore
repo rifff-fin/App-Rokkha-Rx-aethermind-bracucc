@@ -1,0 +1,27 @@
+# dependencies & builds
+node_modules/
+web/node_modules/
+web/dist/
+dist/
+.vite/
+
+# env & OS
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.vscode/
+
+# private notes & submission material (not pushed)
+# (CLAUDE.md, VIDEO_SCRIPT.md, NETLIFY_DEPLOY.md stay local; README.md is required by the rules)
+*.md
+!README.md
+_submission/
+*.pdf
+*.tsbuildinfo
+
+# tool folders & logs
+.claude/
+.netlify/
+*.log
+npm-debug.log*
